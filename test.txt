@@ -1,0 +1,5 @@
+Experiment repository discussion
+
+This session has access to the GitHub repository bharathbr640-lgtm/Expermient.
+The requested task is to create this file with a brief note about our discussion,
+then commit it and push the change to the repository.
