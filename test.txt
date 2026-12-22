@@ -3,3 +3,34 @@ Experiment repository discussion
 This session has access to the GitHub repository bharathbr640-lgtm/Expermient.
 The requested task is to create this file with a brief note about our discussion,
 then commit it and push the change to the repository.
+
+---
+
+What GitHub Means
+
+GitHub is a web-based platform for hosting, reviewing, and collaborating on software
+projects. It is built on top of Git, a distributed version control system that tracks
+changes to files over time, so multiple people can work on the same project without
+overwriting each other's work.
+
+Key ideas:
+
+- Repositories: A repository (or "repo") is a project's home on GitHub. It stores the
+  project's files along with its complete version history.
+- Version control: Every committed change is recorded, so you can see who changed what,
+  when, and why, and you can revert to earlier versions if needed.
+- Branches and pull requests: A branch is an independent line of development. A pull
+  request proposes merging a branch's changes into another branch, enabling review,
+  discussion, and approval before the changes are accepted.
+- Collaboration: Issues, discussions, code review, and inline comments let teams plan
+  work, report bugs, and agree on changes. Contributors can propose updates, and
+  maintainers decide what gets merged.
+- Automation: GitHub Actions can run automated builds, tests, and deployments when code
+  is pushed or a pull request is opened. Other tools cover security scanning of code and
+  dependencies, project planning boards, and documentation hosting.
+- Open source and private work: Public repositories are visible to everyone and are the
+  backbone of much open source software. Private repositories restrict access to chosen
+  collaborators or organizations.
+
+In short, GitHub is where code lives, where changes are proposed and reviewed, and where
+teams coordinate the work of building software together.
